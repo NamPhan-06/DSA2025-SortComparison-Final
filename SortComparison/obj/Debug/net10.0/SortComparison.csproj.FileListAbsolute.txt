@@ -1,0 +1,14 @@
+C:\Users\DELL\DSA\SortComparison\bin\Debug\net10.0\SortComparison.exe
+C:\Users\DELL\DSA\SortComparison\bin\Debug\net10.0\SortComparison.deps.json
+C:\Users\DELL\DSA\SortComparison\bin\Debug\net10.0\SortComparison.runtimeconfig.json
+C:\Users\DELL\DSA\SortComparison\bin\Debug\net10.0\SortComparison.dll
+C:\Users\DELL\DSA\SortComparison\bin\Debug\net10.0\SortComparison.pdb
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\SortComparison.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\SortComparison.AssemblyInfoInputs.cache
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\SortComparison.AssemblyInfo.cs
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\SortComparison.csproj.CoreCompileInputs.cache
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\SortComparison.dll
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\refint\SortComparison.dll
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\SortComparison.pdb
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\SortComparison.genruntimeconfig.cache
+C:\Users\DELL\DSA\SortComparison\obj\Debug\net10.0\ref\SortComparison.dll
